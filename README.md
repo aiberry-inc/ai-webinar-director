@@ -2,9 +2,9 @@
 
 **Plan a webinar and fill its seats — from a single chat with ChatGPT or Claude.**
 
-[日本語版はこちら (README.ja.md)](README.ja.md) · [Website](https://ai-webinar-director.com/) · [Setup guide](https://ai-webinar-director.com/mcp-guide)
+[Japanese](README.ja.md) · [Website](https://ai-webinar-director.com/) · [Setup guide](https://ai-webinar-director.com/mcp-guide)
 
-![AI Webinar Director](images/home.jpg)
+![AI Webinar Director: plan a webinar and fill its seats from one chat](images/banner-en.png)
 
 AI Webinar Director (AIWD) is a webinar planning and promotion service by Aiberry Inc.
 It connects to your AI assistant through MCP (Model Context Protocol), so you can ask for a webinar plan, a landing page, a registration form and reminder emails in plain language.
